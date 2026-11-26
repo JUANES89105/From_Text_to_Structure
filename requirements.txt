@@ -37,6 +37,7 @@ seaborn
 
 # LLM/API access (notebook 1 and aditional_experiments/e4_k_sensitivity/run_extraction.py)
 openai==1.107.2
+anthropic==2.14.0        # notebook 17: review of ungrounded keywords by a larger model
 python-dotenv
 
 # Notebook execution

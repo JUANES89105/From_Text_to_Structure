@@ -1,0 +1,13 @@
+{
+  "scope": "backbone",
+  "records_with_an_ungrounded_keyword": 13386,
+  "records_selected": 5042,
+  "requests": 5294,
+  "retest_requests": 252,
+  "keywords_to_judge": 25205,
+  "ungrounded_keywords": 6603,
+  "ungrounded_on_backbone_edge": 5681,
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "seed": 42
+}

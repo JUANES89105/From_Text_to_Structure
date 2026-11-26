@@ -13,3 +13,6 @@ results/e3_scalability/.matplotlib/
 
 # aditional_experiments: raw console logs (cleaned copies are kept as results/<exp>/run.log)
 aditional_experiments/results/*.log
+
+# API credentials
+.env

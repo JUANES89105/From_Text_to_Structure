@@ -1,0 +1,213 @@
+{
+  "manifest": {
+    "scope": "backbone",
+    "records_with_an_ungrounded_keyword": 13386,
+    "records_selected": 5042,
+    "requests": 5294,
+    "retest_requests": 252,
+    "keywords_to_judge": 25205,
+    "ungrounded_keywords": 6603,
+    "ungrounded_on_backbone_edge": 5681,
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "seed": 42
+  },
+  "run": {
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "request_outcomes": {
+      "succeeded": 5294
+    },
+    "usage": {
+      "input_tokens": 7800479,
+      "output_tokens": 1146937,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+    },
+    "cost_usd_batch": 27.07,
+    "batch_ids": [
+      "msgbatch_014Pm8WRkQMRFyU8SvVrcvaj",
+      "msgbatch_017b2ApPk5GxtWcU9Kyc5ysx"
+    ],
+    "completed_utc": "2026-11-26T18:26:47.607572+00:00",
+    "prompt_sha256": {
+      "system": "904a9cf7ee628947ae31bf5ba8c2ef58cf242c6af47bd31f577afad11f1271e1",
+      "user": "22fb75d8777b212b4036705b76c60079414ff59a3f1b0a288bfbd725aff26c07"
+    }
+  },
+  "keywords_judged": 25205,
+  "failed_judgements": 0,
+  "labels_by_group": {
+    "grounded (control)": {
+      "explicit": 17786,
+      "inferred": 267,
+      "field": 473,
+      "unsupported": 47,
+      "not_a_concept": 29,
+      "total": 18602
+    },
+    "ungrounded, other": {
+      "explicit": 656,
+      "inferred": 226,
+      "field": 9,
+      "unsupported": 30,
+      "not_a_concept": 1,
+      "total": 922
+    },
+    "ungrounded, supports a backbone edge": {
+      "explicit": 2125,
+      "inferred": 1100,
+      "field": 2153,
+      "unsupported": 299,
+      "not_a_concept": 4,
+      "total": 5681
+    }
+  },
+  "labels_target_by_term_type": {
+    "field label": {
+      "explicit": 970,
+      "inferred": 640,
+      "field": 2016,
+      "unsupported": 242,
+      "not_a_concept": 0,
+      "total": 3868
+    },
+    "other term": {
+      "explicit": 1155,
+      "inferred": 460,
+      "field": 137,
+      "unsupported": 57,
+      "not_a_concept": 4,
+      "total": 1813
+    }
+  },
+  "target": {
+    "keywords": 5681,
+    "supported": 5378,
+    "unsupported_or_not_a_concept": 303,
+    "unsupported_share": 0.05333568033796867,
+    "unsupported_share_ci95_halfwidth": 0.005843197969952914
+  },
+  "control": {
+    "verbatim_keywords": 16695,
+    "judged_explicit": 0.9934710991314765,
+    "judged_supported": 0.9986223420185685
+  },
+  "evidence": {
+    "given": 0.9679774148013712,
+    "verbatim_in_record": 0.9971667847173035,
+    "keyword_echoed": 1.0
+  },
+  "backbone_share": {
+    "keyword_instances_supporting_the_backbone": 58951,
+    "ungrounded": 5681,
+    "ungrounded_share": 0.09636817017523028,
+    "judged_unsupported_or_not_a_concept": 303,
+    "judged_unsupported_share": 0.005139861919221048,
+    "edge_document_supports": 38525,
+    "supports_with_an_ungrounded_keyword": 7099,
+    "supports_with_a_keyword_judged_unsupported": 401,
+    "supports_with_a_keyword_judged_unsupported_share": 0.010408825438027255
+  },
+  "repeated_judgement": {
+    "records": 252,
+    "keywords": 1260,
+    "agreement_five_labels": 0.9801587301587301,
+    "kappa_five_labels": 0.941325266644066,
+    "agreement_supported_vs_not": 0.9936507936507937,
+    "ungrounded_keywords": 338,
+    "ungrounded_agreement_five_labels": 0.9349112426035503,
+    "ungrounded_agreement_supported_vs_not": 0.9763313609467456
+  },
+  "backbone": {
+    "published": {
+      "instances_removed": 0,
+      "nodes": 408,
+      "edges": 608,
+      "nodes_lost": 0,
+      "edges_lost": 0,
+      "communities": 7,
+      "modularity_seed42": 0.3560443171946043,
+      "nmi": 1.0,
+      "ari": 1.0,
+      "hub_edge_share": 0.5148026315789473,
+      "total_weight": 38525,
+      "mean_distance_lcc": 2.4092440552210665,
+      "diameter_lcc": 6,
+      "inter_community_edges_kept": 104,
+      "top15_edges_kept": 15
+    },
+    "judged unsupported removed": {
+      "instances_removed": 303,
+      "nodes": 404,
+      "edges": 602,
+      "nodes_lost": 4,
+      "edges_lost": 6,
+      "communities": 7,
+      "modularity_seed42": 0.35845488977777296,
+      "nmi": 0.9714197384869045,
+      "ari": 0.9945683373340166,
+      "hub_edge_share": 0.5132890365448505,
+      "total_weight": 38011,
+      "mean_distance_lcc": 2.4129353233830844,
+      "diameter_lcc": 6,
+      "inter_community_edges_kept": 104,
+      "top15_edges_kept": 15
+    },
+    "judged unsupported or not judged removed": {
+      "instances_removed": 303,
+      "nodes": 404,
+      "edges": 602,
+      "nodes_lost": 4,
+      "edges_lost": 6,
+      "communities": 7,
+      "modularity_seed42": 0.35845488977777296,
+      "nmi": 0.9714197384869045,
+      "ari": 0.9945683373340166,
+      "hub_edge_share": 0.5132890365448505,
+      "total_weight": 38011,
+      "mean_distance_lcc": 2.4129353233830844,
+      "diameter_lcc": 6,
+      "inter_community_edges_kept": 104,
+      "top15_edges_kept": 15
+    }
+  },
+  "edges_lost_without_unsupported": [
+    [
+      "mathematics education",
+      "educational outcomes",
+      22
+    ],
+    [
+      "mathematics education",
+      "urban schools",
+      20
+    ],
+    [
+      "mathematics education",
+      "pedagogical approach",
+      20
+    ],
+    [
+      "mathematics education",
+      "numerical methods",
+      20
+    ],
+    [
+      "engineering education",
+      "inquiry-based learning",
+      20
+    ],
+    [
+      "teacher education",
+      "primary education",
+      20
+    ]
+  ],
+  "concepts_lost_without_unsupported": [
+    "educational outcomes",
+    "numerical methods",
+    "pedagogical approach",
+    "urban schools"
+  ]
+}

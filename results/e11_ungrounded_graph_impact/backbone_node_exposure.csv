@@ -1,0 +1,409 @@
+concept,community,degree,doc_freq,ungrounded,ungrounded_share
+equity in education,0,1,37,16,0.43243243243243246
+science technology engineering mathematics,2,1,239,89,0.3723849372384937
+teacher role,0,1,45,16,0.35555555555555557
+women in stem,2,1,108,36,0.3333333333333333
+student perception,0,1,47,15,0.3191489361702128
+interdisciplinary learning,2,1,117,37,0.3162393162393162
+curriculum change,0,1,39,12,0.3076923076923077
+teacher support,0,1,55,16,0.2909090909090909
+stem education,2,74,6280,1823,0.2902866242038217
+educational context,0,1,63,18,0.2857142857142857
+student understanding,0,1,43,12,0.27906976744186046
+curriculum reform,0,1,189,50,0.26455026455026454
+teacher perspectives,0,1,31,8,0.25806451612903225
+teaching learning,0,1,66,17,0.25757575757575757
+career development,2,1,113,28,0.24778761061946902
+student attitudes,0,2,123,30,0.24390243902439024
+teacher perceptions,0,1,78,19,0.24358974358974358
+science education,2,22,2037,492,0.24153166421207659
+professional growth,2,1,46,11,0.2391304347826087
+teacher attitudes,0,1,63,15,0.23809523809523808
+teaching methods,0,2,459,104,0.22657952069716775
+student motivation,2,3,234,52,0.2222222222222222
+curriculum implementation,0,1,50,11,0.22
+teacher efficacy,0,1,41,9,0.21951219512195122
+teacher development,2,5,296,59,0.19932432432432431
+interdisciplinary education,2,1,87,17,0.19540229885057472
+learning theory,0,1,37,7,0.1891891891891892
+education reform,0,1,69,13,0.18840579710144928
+education policy,0,1,116,21,0.1810344827586207
+educational technology,0,4,429,77,0.1794871794871795
+curriculum design,2,3,260,44,0.16923076923076924
+mathematics education,0,313,22158,3709,0.1673887534976081
+educational reform,0,1,90,15,0.16666666666666666
+undergraduate students,2,3,437,71,0.16247139588100687
+critical pedagogy,0,1,37,6,0.16216216216216217
+middle school teachers,0,1,25,4,0.16
+inclusive education,0,1,259,41,0.1583011583011583
+inquiry-based learning,2,2,212,32,0.1509433962264151
+university education,0,1,88,13,0.14772727272727273
+undergraduate education,2,2,204,30,0.14705882352941177
+teacher practice,0,1,35,5,0.14285714285714285
+classroom environment,0,1,36,5,0.1388888888888889
+elementary education,0,4,382,53,0.1387434554973822
+effective teaching,0,1,38,5,0.13157894736842105
+science learning,2,1,76,10,0.13157894736842105
+student performance,0,4,498,64,0.1285140562248996
+educational research,0,1,117,15,0.1282051282051282
+teacher training,0,11,973,123,0.1264131551901336
+physics education,2,2,388,48,0.12371134020618557
+online learning,2,5,508,61,0.12007874015748031
+tertiary education,0,1,102,12,0.11764705882352941
+student outcomes,0,1,148,17,0.11486486486486487
+educational innovation,0,1,44,5,0.11363636363636363
+women in engineering,2,1,53,6,0.11320754716981132
+teacher collaboration,0,1,54,6,0.1111111111111111
+teacher reflection,0,1,27,3,0.1111111111111111
+teacher beliefs,0,1,199,22,0.11055276381909548
+math education,1,1,298,32,0.10738255033557047
+secondary students,0,1,47,5,0.10638297872340426
+online education,0,1,113,12,0.10619469026548672
+science teaching,2,2,85,9,0.10588235294117647
+student perceptions,2,2,104,11,0.10576923076923077
+philosophy,1,3,116,12,0.10344827586206896
+workforce development,2,1,39,4,0.10256410256410256
+quality education,0,1,78,8,0.10256410256410256
+urban schools,0,1,39,4,0.10256410256410256
+teacher identity,0,1,78,8,0.10256410256410256
+engineering careers,2,1,59,6,0.1016949152542373
+gifted students,0,1,109,11,0.10091743119266056
+curriculum standards,0,1,32,3,0.09375
+technology-enhanced learning,0,1,44,4,0.09090909090909091
+student assessment,0,1,44,4,0.09090909090909091
+career interest,2,1,33,3,0.09090909090909091
+numeracy skills,0,1,56,5,0.08928571428571429
+curriculum development,2,4,327,29,0.08868501529051988
+university students,0,2,219,19,0.0867579908675799
+rural education,0,1,70,6,0.08571428571428572
+secondary teachers,0,1,35,3,0.08571428571428572
+pedagogy,0,7,514,44,0.08560311284046693
+student engagement,2,5,390,33,0.08461538461538462
+cognitive skills,0,1,107,9,0.08411214953271028
+teaching method,0,1,36,3,0.08333333333333333
+differential calculus,0,1,49,4,0.08163265306122448
+teacher self-efficacy,0,1,37,3,0.08108108108108109
+rational numbers,0,1,50,4,0.08
+technology education,2,4,139,11,0.07913669064748201
+k-12 education,2,2,139,11,0.07913669064748201
+urban education,0,1,76,6,0.07894736842105263
+inclusion,6,1,143,11,0.07692307692307693
+mathematics research,0,1,26,2,0.07692307692307693
+math anxiety,0,1,143,11,0.07692307692307693
+teacher competence,0,1,66,5,0.07575757575757576
+teacher knowledge,0,4,305,23,0.07540983606557378
+pedagogical knowledge,0,2,120,9,0.075
+primary school teachers,0,1,95,7,0.07368421052631578
+student success,2,3,165,12,0.07272727272727272
+teacher practices,0,1,56,4,0.07142857142857142
+primary teachers,0,1,72,5,0.06944444444444445
+learning environment,0,1,88,6,0.06818181818181818
+student achievement,0,2,458,31,0.06768558951965066
+teacher quality,0,1,74,5,0.06756756756756757
+student learning,2,5,502,33,0.06573705179282868
+personalized learning,4,1,122,8,0.06557377049180328
+history,1,1,92,6,0.06521739130434782
+classroom practice,0,1,62,4,0.06451612903225806
+geometry education,0,1,63,4,0.06349206349206349
+career choice,2,1,63,4,0.06349206349206349
+teaching strategies,0,1,111,7,0.06306306306306306
+informal learning,2,1,111,7,0.06306306306306306
+situated learning,0,1,48,3,0.0625
+secondary education,0,4,562,35,0.06227758007117438
+innovation,1,1,194,12,0.061855670103092786
+student thinking,0,1,49,3,0.061224489795918366
+faculty development,2,1,66,4,0.06060606060606061
+steam education,2,1,413,25,0.06053268765133172
+classroom teaching,0,1,50,3,0.06
+instructional design,0,2,167,10,0.059880239520958084
+critical thinking,2,2,679,40,0.05891016200294551
+learning strategies,0,1,72,4,0.05555555555555555
+mathematics attitudes,0,1,36,2,0.05555555555555555
+project-based learning,2,1,334,18,0.05389221556886228
+teacher learning,0,3,188,10,0.05319148936170213
+mathematical reasoning,0,1,245,13,0.053061224489795916
+statistics education,0,2,264,14,0.05303030303030303
+teacher preparation,0,5,347,18,0.05187319884726225
+secondary school students,0,1,97,5,0.05154639175257732
+female students,0,1,118,6,0.05084745762711865
+primary school students,0,1,99,5,0.050505050505050504
+elementary school students,0,1,81,4,0.04938271604938271
+development,1,1,82,4,0.04878048780487805
+mathematical modeling,0,1,350,17,0.04857142857142857
+mathematical performance,0,1,64,3,0.046875
+quantitative literacy,0,1,43,2,0.046511627906976744
+prospective teachers,0,2,282,13,0.04609929078014184
+mathematics teaching,0,2,439,20,0.04555808656036447
+mathematical argumentation,0,1,22,1,0.045454545454545456
+school performance,0,2,112,5,0.044642857142857144
+technology enhanced learning,0,1,45,2,0.044444444444444446
+vocational education,0,1,114,5,0.043859649122807015
+textbook analysis,0,1,46,2,0.043478260869565216
+machine learning,4,3,580,25,0.04310344827586207
+learning outcomes,0,2,304,13,0.04276315789473684
+mathematical education,1,2,352,15,0.04261363636363636
+stem careers,2,3,141,6,0.0425531914893617
+reading comprehension,0,1,71,3,0.04225352112676056
+educational outcomes,0,1,95,4,0.042105263157894736
+pre-service teachers,0,4,621,26,0.04186795491143317
+engineering technology,2,1,72,3,0.041666666666666664
+pedagogical approach,0,1,48,2,0.041666666666666664
+mathematics reform,0,1,24,1,0.041666666666666664
+space education,2,1,49,2,0.04081632653061224
+teacher effectiveness,0,1,50,2,0.04
+computer science education,0,1,150,6,0.04
+undergraduate,0,1,75,3,0.04
+high school students,2,2,451,18,0.03991130820399113
+diversity,1,2,207,8,0.03864734299516908
+mathematics performance,0,1,187,7,0.0374331550802139
+university level,0,1,27,1,0.037037037037037035
+educational software,0,1,56,2,0.03571428571428571
+outreach programs,2,1,28,1,0.03571428571428571
+student participation,0,1,56,2,0.03571428571428571
+cognition,1,3,143,5,0.03496503496503497
+learning difficulties,0,1,86,3,0.03488372093023256
+engineering education,2,39,3128,109,0.03484654731457801
+classroom practices,0,1,58,2,0.034482758620689655
+early childhood education,2,3,294,10,0.034013605442176874
+procedural knowledge,3,1,59,2,0.03389830508474576
+financial literacy,0,1,59,2,0.03389830508474576
+classroom assessment,0,1,30,1,0.03333333333333333
+bilingual education,0,1,90,3,0.03333333333333333
+preservice teachers,0,6,480,16,0.03333333333333333
+interdisciplinary,1,1,123,4,0.032520325203252036
+stem disciplines,2,1,154,5,0.032467532467532464
+early childhood,2,2,249,8,0.0321285140562249
+elementary teachers,0,2,94,3,0.031914893617021274
+artificial intelligence,4,8,671,21,0.03129657228017884
+teaching quality,0,1,96,3,0.03125
+math skills,0,1,98,3,0.030612244897959183
+statistical literacy,0,1,66,2,0.030303030303030304
+motivation,1,2,530,16,0.03018867924528302
+mathematical skills,0,1,166,5,0.030120481927710843
+teaching practice,0,1,133,4,0.03007518796992481
+adaptive learning,4,1,101,3,0.0297029702970297
+elementary school,0,3,371,11,0.029649595687331536
+primary students,0,1,34,1,0.029411764705882353
+mobile learning,2,1,171,5,0.029239766081871343
+didactics,0,1,36,1,0.027777777777777776
+project based learning,2,1,146,4,0.0273972602739726
+elementary students,0,1,111,3,0.02702702702702703
+mathematical achievement,0,1,74,2,0.02702702702702703
+probability,1,1,149,4,0.026845637583892617
+problem solving,4,3,1346,36,0.02674591381872214
+mathematics achievement,0,1,489,13,0.026584867075664622
+primary education,0,6,651,17,0.026113671274961597
+pedagogical practices,0,1,77,2,0.025974025974025976
+mathematical content,0,1,39,1,0.02564102564102564
+mathematics learning,0,1,590,15,0.025423728813559324
+mathematical discourse,0,1,40,1,0.025
+lesson planning,0,1,40,1,0.025
+informatics,1,1,82,2,0.024390243902439025
+deep learning,4,2,164,4,0.024390243902439025
+mathematical ability,0,1,83,2,0.024096385542168676
+college students,0,1,125,3,0.024
+professional development,2,11,968,23,0.023760330578512397
+learning process,0,1,128,3,0.0234375
+mathematical competencies,0,1,86,2,0.023255813953488372
+teacher professional development,2,4,307,7,0.02280130293159609
+learning mathematics,0,1,44,1,0.022727272727272728
+mathematics instruction,0,1,133,3,0.022556390977443608
+novice teachers,0,1,45,1,0.022222222222222223
+mathematical creativity,0,1,91,2,0.02197802197802198
+academic success,0,1,138,3,0.021739130434782608
+classroom discourse,0,1,46,1,0.021739130434782608
+mathematical proficiency,0,1,46,1,0.021739130434782608
+mathematics classroom,0,1,47,1,0.02127659574468085
+elementary school teachers,0,1,47,1,0.02127659574468085
+mathematical problems,0,1,95,2,0.021052631578947368
+interactive learning,0,1,97,2,0.020618556701030927
+mathematical models,0,1,98,2,0.02040816326530612
+numerical cognition,0,1,49,1,0.02040816326530612
+mathematical knowledge,0,1,491,10,0.020366598778004074
+teaching practices,0,2,200,4,0.02
+education,1,39,2608,52,0.019938650306748466
+experiential learning,2,2,154,3,0.01948051948051948
+mathematical understanding,0,1,103,2,0.019417475728155338
+mathematization,0,1,54,1,0.018518518518518517
+mathematical practices,0,1,54,1,0.018518518518518517
+academic achievement,0,8,830,15,0.018072289156626505
+mechanical engineering,2,1,111,2,0.018018018018018018
+algorithmic thinking,4,1,56,1,0.017857142857142856
+blended learning,0,2,226,4,0.017699115044247787
+teacher education,0,27,2270,40,0.01762114537444934
+mathematical thinking,0,2,398,7,0.017587939698492462
+electrical engineering,2,1,114,2,0.017543859649122806
+teacher,1,2,57,1,0.017543859649122806
+mathematical problem-solving,0,1,57,1,0.017543859649122806
+english language learners,0,1,59,1,0.01694915254237288
+distance education,2,1,237,4,0.016877637130801686
+middle school students,2,2,179,3,0.01675977653631285
+classroom management,0,1,60,1,0.016666666666666666
+mathematical abilities,0,1,60,1,0.016666666666666666
+robotics,4,2,303,5,0.0165016501650165
+mathematical proof,0,1,62,1,0.016129032258064516
+technology,1,5,311,5,0.01607717041800643
+curriculum,1,5,501,8,0.015968063872255488
+primary schools,0,1,129,2,0.015503875968992248
+mathematics anxiety,0,1,195,3,0.015384615384615385
+cognitive science,0,1,65,1,0.015384615384615385
+assessment,1,1,132,2,0.015151515151515152
+teaching materials,0,1,66,1,0.015151515151515152
+mathematics education research,0,1,67,1,0.014925373134328358
+conceptual understanding,0,1,202,3,0.01485148514851485
+learning disabilities,0,1,203,3,0.014778325123152709
+mathematics curriculum,0,1,137,2,0.014598540145985401
+stem learning,2,1,137,2,0.014598540145985401
+algebraic thinking,0,1,72,1,0.013888888888888888
+engineering,1,10,433,6,0.013856812933025405
+discrete mathematics,0,1,219,3,0.0136986301369863
+gifted education,0,1,76,1,0.013157894736842105
+engineering students,2,3,309,4,0.012944983818770227
+numeracy,1,5,243,3,0.012345679012345678
+primary school,0,1,330,4,0.012121212121212121
+online teaching,0,1,83,1,0.012048192771084338
+research,1,2,251,3,0.01195219123505976
+science teachers,2,1,84,1,0.011904761904761904
+statistics,1,3,184,2,0.010869565217391304
+academic performance,0,8,866,9,0.010392609699769052
+instructional practices,0,1,100,1,0.01
+secondary school,0,1,212,2,0.009433962264150943
+mathematical techniques,0,1,110,1,0.00909090909090909
+undergraduate research,2,1,111,1,0.009009009009009009
+university,1,3,118,1,0.00847457627118644
+mathematical competence,0,1,121,1,0.008264462809917356
+science,1,4,364,3,0.008241758241758242
+active learning,2,2,374,3,0.008021390374331552
+equity,6,1,250,2,0.008
+problem-solving,4,1,255,2,0.00784313725490196
+graduate students,2,1,129,1,0.007751937984496124
+elementary schools,0,1,129,1,0.007751937984496124
+mathematical learning,0,1,129,1,0.007751937984496124
+computer programming,2,1,131,1,0.007633587786259542
+special education,0,2,289,2,0.006920415224913495
+engineering mathematics,2,2,147,1,0.006802721088435374
+mathematical concepts,0,1,295,2,0.006779661016949152
+achievement,1,2,153,1,0.006535947712418301
+mathematical problem solving,0,1,153,1,0.006535947712418301
+teacher educators,0,2,156,1,0.00641025641025641
+creative thinking,2,1,157,1,0.006369426751592357
+children,1,1,158,1,0.006329113924050633
+e-learning,1,1,344,2,0.005813953488372093
+programming,4,5,181,1,0.0055248618784530384
+stem,1,3,583,3,0.005145797598627788
+mathematical literacy,0,1,212,1,0.0047169811320754715
+computational thinking,4,8,681,3,0.004405286343612335
+realistic mathematics education,0,1,242,1,0.004132231404958678
+geometry,0,3,485,2,0.004123711340206186
+middle school,2,3,257,1,0.0038910505836575876
+virtual reality,5,1,266,1,0.0037593984962406013
+teaching,1,4,281,1,0.0035587188612099642
+algebra,0,2,287,1,0.003484320557491289
+learning,1,6,291,1,0.003436426116838488
+higher education,2,11,1493,5,0.003348961821835231
+mathematical modelling,0,1,300,1,0.0033333333333333335
+data mining,4,1,313,1,0.003194888178913738
+mathematics teachers,0,2,326,1,0.003067484662576687
+gender,1,1,329,1,0.00303951367781155
+pedagogical content knowledge,0,4,335,1,0.0029850746268656717
+computer science,4,5,676,2,0.0029585798816568047
+mathematics,1,31,2490,7,0.002811244979919679
+augmented reality,5,2,417,1,0.002398081534772182
+self-efficacy,1,1,474,1,0.002109704641350211
+basic education,0,1,58,0,0.0
+school mathematics,0,1,75,0,0.0
+creativity,1,1,184,0,0.0
+learning environments,0,1,68,0,0.0
+literacy,1,4,195,0,0.0
+elementary mathematics,0,1,79,0,0.0
+multiplication,0,1,42,0,0.0
+geometry teaching,0,1,32,0,0.0
+secondary mathematics,0,1,78,0,0.0
+undergraduate mathematics,0,1,46,0,0.0
+physical education,0,1,146,0,0.0
+learning achievement,0,1,70,0,0.0
+learning style,0,1,43,0,0.0
+curriculum materials,0,1,26,0,0.0
+mathematical beliefs,0,1,30,0,0.0
+history of mathematics,0,1,111,0,0.0
+educational process,0,1,60,0,0.0
+mathematicians,0,1,56,0,0.0
+mathematical activity,0,1,31,0,0.0
+mathematical connections,0,1,36,0,0.0
+conceptual knowledge,3,2,70,0,0.0
+learning styles,0,1,67,0,0.0
+mathematics classrooms,0,1,36,0,0.0
+intelligent tutoring system,0,1,83,0,0.0
+technical universities,0,1,37,0,0.0
+mathematics teacher education,0,1,85,0,0.0
+student learning outcomes,0,1,73,0,0.0
+critical mathematics,0,1,26,0,0.0
+geometry learning,0,1,42,0,0.0
+integral calculus,0,1,55,0,0.0
+curricula,2,5,251,0,0.0
+teacher educator,0,1,29,0,0.0
+teachers,1,4,213,0,0.0
+preservice teacher education,0,1,55,0,0.0
+instructional practice,0,1,31,0,0.0
+instructional strategies,0,1,43,0,0.0
+student teachers,0,2,96,0,0.0
+mathematical development,0,1,54,0,0.0
+adult education,0,1,38,0,0.0
+language,1,2,78,0,0.0
+civil engineering,2,1,65,0,0.0
+research experience,2,1,49,0,0.0
+kindergarten,0,1,87,0,0.0
+teachers beliefs,0,1,25,0,0.0
+teaching and learning,0,1,123,0,0.0
+textbooks,0,1,90,0,0.0
+computer algebra system,0,1,37,0,0.0
+computer algebra,0,1,36,0,0.0
+training,1,1,31,0,0.0
+abstract algebra,0,1,37,0,0.0
+understanding,0,1,41,0,0.0
+secondary schools,0,2,158,0,0.0
+mathematical practice,0,1,58,0,0.0
+mathematical communication,0,1,84,0,0.0
+learning models,0,1,41,0,0.0
+software engineering,4,1,117,0,0.0
+math achievement,0,1,96,0,0.0
+mathematical tasks,0,1,47,0,0.0
+mathematics teacher,0,2,181,0,0.0
+teaching approaches,0,1,32,0,0.0
+computer-assisted instruction,0,1,37,0,0.0
+mathematical sciences,0,1,36,0,0.0
+lesson study,0,3,212,0,0.0
+philosophy of mathematics,0,1,35,0,0.0
+computer algebra systems,0,1,52,0,0.0
+mathematical objects,0,1,27,0,0.0
+health literacy,1,1,36,0,0.0
+teacher candidates,0,1,83,0,0.0
+general education,0,1,56,0,0.0
+community college,2,1,107,0,0.0
+high school,0,2,234,0,0.0
+educational data mining,0,1,90,0,0.0
+university mathematics,0,1,40,0,0.0
+mentoring,2,1,122,0,0.0
+computer aided instruction,0,1,47,0,0.0
+intelligent tutoring systems,0,1,69,0,0.0
+calculus,1,3,389,0,0.0
+linear algebra,0,1,177,0,0.0
+future teachers,0,1,31,0,0.0
+mathematical cognition,0,1,55,0,0.0
+pedagogical strategies,0,1,42,0,0.0
+engineering design,2,1,212,0,0.0
+physics,1,3,193,0,0.0
+numerical methods,0,1,70,0,0.0
+students,1,7,468,0,0.0
+educational games,0,1,46,0,0.0
+mathematical identity,0,1,27,0,0.0
+engineering design process,2,1,82,0,0.0
+instructional quality,0,1,66,0,0.0
+critical mathematics education,0,1,61,0,0.0
+educational robotics,2,2,156,0,0.0
+preschool teachers,0,1,29,0,0.0
+teacher noticing,0,1,103,0,0.0
+realistic mathematics,0,1,27,0,0.0
+flipped classroom,0,1,173,0,0.0
+gamification,1,1,226,0,0.0
+flipped learning,0,1,51,0,0.0

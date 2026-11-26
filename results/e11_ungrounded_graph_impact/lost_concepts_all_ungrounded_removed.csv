@@ -1,0 +1,76 @@
+concept,community,degree,doc_freq,ungrounded,ungrounded_share
+steam education,2,1,413,25,0.06053268765133172
+distance education,2,1,237,4,0.016877637130801686
+inquiry-based learning,2,2,212,32,0.1509433962264151
+undergraduate education,2,2,204,30,0.14705882352941177
+stem disciplines,2,1,154,5,0.032467532467532464
+computer science education,0,1,150,6,0.04
+physical education,0,1,146,0,0.0
+female students,0,1,118,6,0.05084745762711865
+online education,0,1,113,12,0.10619469026548672
+women in stem,2,1,108,36,0.3333333333333333
+educational outcomes,0,1,95,4,0.042105263157894736
+university education,0,1,88,13,0.14772727272727273
+science teaching,2,2,85,9,0.10588235294117647
+intelligent tutoring system,0,1,83,0,0.0
+quality education,0,1,78,8,0.10256410256410256
+science learning,2,1,76,10,0.13157894736842105
+gifted education,0,1,76,1,0.013157894736842105
+undergraduate,0,1,75,3,0.04
+engineering technology,2,1,72,3,0.041666666666666664
+reading comprehension,0,1,71,3,0.04225352112676056
+numerical methods,0,1,70,0,0.0
+rural education,0,1,70,6,0.08571428571428572
+faculty development,2,1,66,4,0.06060606060606061
+career choice,2,1,63,4,0.06349206349206349
+educational process,0,1,60,0,0.0
+engineering careers,2,1,59,6,0.1016949152542373
+basic education,0,1,58,0,0.0
+numeracy skills,0,1,56,5,0.08928571428571429
+general education,0,1,56,0,0.0
+teacher support,0,1,55,16,0.2909090909090909
+flipped learning,0,1,51,0,0.0
+teacher effectiveness,0,1,50,2,0.04
+research experience,2,1,49,0,0.0
+numerical cognition,0,1,49,1,0.02040816326530612
+space education,2,1,49,2,0.04081632653061224
+pedagogical approach,0,1,48,2,0.041666666666666664
+secondary students,0,1,47,5,0.10638297872340426
+computer aided instruction,0,1,47,0,0.0
+student perception,0,1,47,15,0.3191489361702128
+educational games,0,1,46,0,0.0
+professional growth,2,1,46,11,0.2391304347826087
+teacher role,0,1,45,16,0.35555555555555557
+technology enhanced learning,0,1,45,2,0.044444444444444446
+student assessment,0,1,44,4,0.09090909090909091
+educational innovation,0,1,44,5,0.11363636363636363
+student understanding,0,1,43,12,0.27906976744186046
+instructional strategies,0,1,43,0,0.0
+pedagogical strategies,0,1,42,0,0.0
+teacher efficacy,0,1,41,9,0.21951219512195122
+curriculum change,0,1,39,12,0.3076923076923077
+urban schools,0,1,39,4,0.10256410256410256
+workforce development,2,1,39,4,0.10256410256410256
+effective teaching,0,1,38,5,0.13157894736842105
+abstract algebra,0,1,37,0,0.0
+technical universities,0,1,37,0,0.0
+learning theory,0,1,37,7,0.1891891891891892
+critical pedagogy,0,1,37,6,0.16216216216216217
+teacher self-efficacy,0,1,37,3,0.08108108108108109
+equity in education,0,1,37,16,0.43243243243243246
+computer algebra,0,1,36,0,0.0
+classroom environment,0,1,36,5,0.1388888888888889
+teaching method,0,1,36,3,0.08333333333333333
+mathematical sciences,0,1,36,0,0.0
+primary students,0,1,34,1,0.029411764705882353
+career interest,2,1,33,3,0.09090909090909091
+curriculum standards,0,1,32,3,0.09375
+future teachers,0,1,31,0,0.0
+teacher perspectives,0,1,31,8,0.25806451612903225
+instructional practice,0,1,31,0,0.0
+classroom assessment,0,1,30,1,0.03333333333333333
+preschool teachers,0,1,29,0,0.0
+outreach programs,2,1,28,1,0.03571428571428571
+teacher reflection,0,1,27,3,0.1111111111111111
+middle school teachers,0,1,25,4,0.16
+mathematical argumentation,0,1,22,1,0.045454545454545456

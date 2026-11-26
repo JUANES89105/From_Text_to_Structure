@@ -16,9 +16,9 @@ The workflow has three parts, each implemented as numbered Jupyter notebooks tha
 
 1. **Pipeline (notebooks 1 to 5):** LLM-based keyword extraction, construction of the Conceptual Rhizomatic Space (CRS), backbone extraction through edge-weight thresholds, network characterization, and sensitivity to the semantic threshold.
 2. **Evaluation of the extraction step (notebooks 6 to 11):** external benchmark (Inspec), human evaluation, corpus profile, keyphrase-extraction baselines, model dependence (8B vs 70B) and a corpus-wide grounding audit of the generated keywords.
-3. **Structural robustness and comparisons (notebooks 12 to 15):** ablation of the semantic constraint against the unconstrained co-word network, behaviour across corpus sizes, comparison with LDA topic modeling, and reconstruction of token usage and inference cost.
+3. **Structural robustness and comparisons (notebooks 12 to 17):** ablation of the semantic constraint against the unconstrained co-word network, the network rebuilt without ungrounded keywords and their review by a second model, behaviour across corpus sizes, comparison with LDA topic modeling, and reconstruction of token usage and inference cost.
 
-Experiments that were run during the revision but are **not reported in the manuscript** live in `aditional_experiments/` (see below).
+Two further experiments run during the revision live in `aditional_experiments/` (see below); the first is reported in the manuscript since the second revision, the second is not.
 
 ---
 
@@ -91,11 +91,13 @@ The original Scopus metadata are subject to Elsevier's licensing terms and there
 ├── 10. MODEL_COMPARISON_8B_70B.ipynb      LLaMA 3.1 8B vs LLaMA 3.3 70B                     (Section IV-A4)
 ├── 11. GROUNDING_AUDIT.ipynb              Grounding of every generated keyword in its record (Section IV-A5, Table 5)
 ├── 12. SEMANTIC_FILTER_ABLATION.ipynb     Co-word network vs tau = 0.40; threshold sweep    (Sections III-C, III-D, IV-C2; Tables 6, 7; Figure 3)
-├── 13. CORPUS_SIZE_SCALABILITY.ipynb      Graph stage on samples of 500 to 25,000 documents (Section IV-D2, Table 8; Appendix A-D)
-├── 14. LDA_COMPARISON.ipynb               LDA topics vs CRS communities                     (Section IV-D3, Table 9)
+├── 13. CORPUS_SIZE_SCALABILITY.ipynb      Graph stage on samples of 500 to 25,000 documents (Section IV-D2, Table 11; Appendix A-D)
+├── 14. LDA_COMPARISON.ipynb               LDA topics vs CRS communities                     (Section IV-D3, Table 12)
 ├── 15. EXTRACTION_COST.ipynb              Token usage and inference cost reconstruction     (Appendix A-D)
+├── 16. UNGROUNDED_GRAPH_IMPACT.ipynb      CRS rebuilt without the ungrounded keywords       (Section IV-C3, Table 8)
+├── 17. UNGROUNDED_LLM_REVIEW.ipynb        LLM-as-a-judge review of ungrounded keywords      (Section IV-C3, Table 9)
 ├── data/                                  Public inputs added in the revision (see table above)
-├── results/                               Outputs of notebooks 8 to 15, one folder per experiment
+├── results/                               Outputs of notebooks 8 to 17, one folder per experiment
 ├── scripts/                               Library modules imported by the notebooks
 │   ├── common.py                          Paths, constants, loaders, graph helpers, Louvain, partition agreement
 │   ├── crs_reference.py                   Reference CRS constructor (verbatim logic of notebooks 2, 3 and 5)
@@ -182,13 +184,21 @@ Exports the CRS backbone partition and the document-level community assignments,
 
 Rebuilds the exact chat prompt of notebook 1 for each of the 52,947 documents of the corpus and tokenises it with the Llama 3.1 tokenizer (chat-template control tokens included); reconstructs the output tokens from the saved keyword lists and checks token-exact reconstruction on the saved raw responses; prices the run at the provider's list price and reports a wall-clock lower bound. Private input: the record file. Output: `results/e7_extraction_cost/`.
 
+### 16. UNGROUNDED_GRAPH_IMPACT.ipynb
+
+Follows the 16,563 keyword instances that notebook 11 left ungrounded through the vocabulary, the full CRS and the backbone, and rebuilds the CRS after deleting them (all of them; all except the three field labels; only the field labels). Each deletion is compared with ten random deletions of the same number of instances. Reports, for every backbone concept and edge, the share of its supporting documents that depends on an ungrounded keyword. Inputs: `EID_KEYWORDS.xlsx` and `results/e5_grounding_leakage/per_keyword.csv.gz`; no private input and no model call. Outputs in `results/e11_ungrounded_graph_impact/`. Gate: exact reproduction of the published CRS.
+
+### 17. UNGROUNDED_LLM_REVIEW.ipynb
+
+Analyses the LLM-as-a-judge evaluation of ungrounded keywords made by Claude Opus 5.5 (`claude-opus-5-5`, medium effort, Message Batches API, 26 November 2026). The model read the 5,042 records in which an ungrounded keyword supports a backbone edge, as the extraction model saw them, with all their keywords and without knowing which ones notebook 11 had flagged, and labelled each keyword explicit, inferred, field, unsupported or not_a_concept, quoting a passage as evidence. The notebook tabulates the labels by group, checks the control (grounded keywords), the verbatim evidence and a second judgement of 5% of the records, computes the share of the keyword instances supporting the backbone that the judge leaves without a basis, and rebuilds the backbone without the keywords judged unsupported. The calls are made by `scripts/e12_ungrounded_judge.py` (`prepare`, `estimate`, `pilot`, `submit`, `collect`), with the prompt in `scripts/prompts/e12_judge_system.txt` and `e12_judge_user.txt`; it needs `ANTHROPIC_API_KEY` (environment or `.env`) and the private records, and the run cost US$27.07. `results/e12_ungrounded_llm_judge/judgements.csv` holds the labels keyed by EID and position; the passages quoted by the model are Scopus text and are not redistributed.
+
 ---
 
-# Additional experiments (not reported in the manuscript)
+# Additional experiments
 
-`aditional_experiments/` contains two analyses that were run during the revision and are provided for completeness; their numbers do not appear in the manuscript:
+`aditional_experiments/` contains two analyses that were run during the revision. A1 is reported in the manuscript (Section IV-C4, Table 10); the numbers of A2 do not appear in it:
 
-- `A1. SCOPUS_KEYWORD_BASELINE.ipynb`: the same CRS constructor applied to the author and index keywords that Scopus already provides for the same records (all keywords, first five, and the unconstrained co-word variant), compared with the LLM-keyword CRS.
+- `A1. SCOPUS_KEYWORD_BASELINE.ipynb`: the same CRS constructor applied to the author and index keywords that Scopus already provides for the same records (all keywords, first five, and the unconstrained co-word variant), compared with the LLM-keyword CRS. Since the second revision its main comparison (LLM keywords, all Scopus keywords, first five Scopus keywords) is reported in the manuscript (Section IV-C4, Table 10); the notebook stays in this folder.
 - `A2. K_SENSITIVITY.ipynb` and `e4_k_sensitivity/run_extraction.py`: sensitivity of the graph to the number of keywords per document; the k = 5 arm and the dry run are included, the k = 10 extraction requires an OpenRouter key.
 
 See `aditional_experiments/README.md`.

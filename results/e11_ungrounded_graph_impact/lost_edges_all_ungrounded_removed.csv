@@ -1,0 +1,119 @@
+u,v,weight,weight_without_ungrounded,loss,touches_hub,touches_field_label,inter_community,kept
+mathematics education,intelligent tutoring system,37,19,0.4864864864864865,True,True,False,False
+student motivation,stem education,34,18,0.47058823529411764,False,True,False,False
+women in stem,stem education,33,17,0.48484848484848486,False,True,False,False
+mathematics education,online education,31,19,0.3870967741935484,True,True,False,False
+mathematics education,teacher support,31,18,0.4193548387096774,True,True,False,False
+mathematics education,teacher role,30,16,0.4666666666666667,True,True,False,False
+science education,teacher development,30,19,0.3666666666666667,False,True,False,False
+mathematics education,basic education,30,19,0.3666666666666667,True,True,False,False
+mathematics education,undergraduate education,30,16,0.4666666666666667,True,True,True,False
+science education,steam education,29,17,0.4137931034482759,False,True,False,False
+mathematics education,rural education,29,18,0.3793103448275862,True,True,False,False
+mathematics education,student understanding,29,14,0.5172413793103448,True,True,False,False
+faculty development,stem education,29,19,0.3448275862068966,False,True,False,False
+mathematics education,computer science education,28,19,0.3214285714285714,True,True,False,False
+mathematics education,female students,28,14,0.5,True,True,False,False
+technology education,stem education,28,17,0.3928571428571429,False,True,False,False
+science education,high school students,27,18,0.33333333333333337,False,True,False,False
+mathematics education,school performance,27,9,0.6666666666666667,True,True,False,False
+stem education,science learning,27,13,0.5185185185185186,False,True,False,False
+mathematics education,effective teaching,26,17,0.34615384615384615,True,True,False,False
+stem education,university students,26,17,0.34615384615384615,False,True,True,False
+mathematics education,science teaching,26,17,0.34615384615384615,True,True,True,False
+elementary education,stem education,26,16,0.3846153846153846,False,True,True,False
+educational technology,artificial intelligence,26,14,0.46153846153846156,False,False,True,False
+mathematics education,flipped learning,26,19,0.2692307692307693,True,True,False,False
+science education,student achievement,26,16,0.3846153846153846,False,True,True,False
+early childhood education,stem education,25,19,0.24,False,True,False,False
+engineering students,stem education,25,16,0.36,False,True,False,False
+mathematics education,teacher effectiveness,25,15,0.4,True,True,False,False
+elementary education,preservice teachers,25,16,0.36,False,False,False,False
+instructional design,stem education,24,18,0.25,False,True,True,False
+mathematics education,secondary students,24,19,0.20833333333333337,True,True,False,False
+science education,preservice teachers,24,19,0.20833333333333337,False,True,True,False
+mathematics education,critical pedagogy,24,18,0.25,True,True,False,False
+engineering careers,stem education,23,8,0.6521739130434783,False,True,False,False
+teacher training,educational technology,23,13,0.4347826086956522,False,False,False,False
+student attitudes,stem education,23,17,0.26086956521739135,False,True,True,False
+career choice,stem education,23,19,0.17391304347826086,False,True,False,False
+mathematics education,teacher reflection,23,19,0.17391304347826086,True,True,False,False
+mathematics education,gifted education,23,14,0.3913043478260869,True,True,False,False
+mathematics education,physical education,23,12,0.4782608695652174,True,True,False,False
+mathematics education,reading comprehension,23,14,0.3913043478260869,True,True,False,False
+engineering education,stem disciplines,23,19,0.17391304347826086,False,False,False,False
+mathematics education,technology enhanced learning,23,14,0.3913043478260869,True,True,False,False
+science education,student learning,23,11,0.5217391304347826,False,True,False,False
+mathematics education,university education,22,11,0.5,True,True,False,False
+mathematics education,educational outcomes,22,11,0.5,True,True,False,False
+mathematics education,equity in education,22,11,0.5,True,True,False,False
+mathematics education,preschool teachers,22,19,0.13636363636363635,True,True,False,False
+mathematics education,quality education,22,7,0.6818181818181819,True,True,False,False
+mathematics education,computer aided instruction,22,16,0.2727272727272727,True,True,False,False
+academic achievement,student performance,22,18,0.18181818181818177,False,False,False,False
+mathematics education,teaching method,22,19,0.13636363636363635,True,True,False,False
+mathematics education,undergraduate,22,18,0.18181818181818177,True,True,False,False
+teacher education,online learning,22,17,0.2272727272727273,False,False,True,False
+stem education,research experience,22,5,0.7727272727272727,False,True,False,False
+mathematics education,numeracy skills,22,17,0.2272727272727273,True,True,False,False
+mathematics education,future teachers,22,16,0.2727272727272727,True,True,False,False
+professional development,teacher development,22,16,0.2727272727272727,False,False,False,False
+science education,middle school,22,15,0.31818181818181823,False,True,False,False
+science education,inquiry-based learning,22,14,0.36363636363636365,False,True,False,False
+mathematics education,educational games,22,15,0.31818181818181823,True,True,False,False
+science education,stem careers,22,12,0.4545454545454546,False,True,False,False
+engineering technology,stem education,22,15,0.31818181818181823,False,True,False,False
+science teaching,stem education,21,10,0.5238095238095238,False,True,False,False
+mathematics education,numerical cognition,21,18,0.1428571428571429,True,True,False,False
+mathematics education,teacher self-efficacy,21,17,0.19047619047619047,True,True,False,False
+stem education,workforce development,21,10,0.5238095238095238,False,True,False,False
+stem education,career interest,21,17,0.19047619047619047,False,True,False,False
+secondary education,teacher training,21,19,0.09523809523809523,False,False,False,False
+active learning,student engagement,21,19,0.09523809523809523,False,False,False,False
+mathematics education,pedagogical strategies,21,16,0.23809523809523814,True,True,False,False
+mathematics education,educational innovation,21,14,0.33333333333333337,True,True,False,False
+mathematics education,teacher efficacy,21,14,0.33333333333333337,True,True,False,False
+mathematics education,educational process,21,18,0.1428571428571429,True,True,False,False
+mathematics education,curriculum change,21,11,0.47619047619047616,True,True,False,False
+mathematics education,curriculum standards,21,15,0.2857142857142857,True,True,False,False
+mathematics education,general education,21,15,0.2857142857142857,True,True,False,False
+mathematics education,technical universities,21,19,0.09523809523809523,True,True,False,False
+mathematics education,student perception,21,11,0.47619047619047616,True,True,False,False
+mathematics education,instructional strategies,21,16,0.23809523809523814,True,True,False,False
+outreach programs,stem education,21,11,0.47619047619047616,False,True,False,False
+teacher development,professional growth,21,8,0.6190476190476191,False,False,False,False
+distance education,online learning,21,17,0.19047619047619047,False,False,False,False
+student learning,higher education,21,19,0.09523809523809523,False,False,False,False
+teacher education,statistics education,21,18,0.1428571428571429,False,False,False,False
+mathematics education,mathematical argumentation,20,16,0.19999999999999996,True,True,False,False
+mathematics education,classroom environment,20,16,0.19999999999999996,True,True,False,False
+mathematics education,abstract algebra,20,17,0.15000000000000002,True,True,False,False
+mathematics education,k-12 education,20,11,0.44999999999999996,True,True,True,False
+mathematics education,student assessment,20,12,0.4,True,True,False,False
+mathematics education,instructional practice,20,18,0.09999999999999998,True,True,False,False
+mathematics education,teacher perspectives,20,15,0.25,True,True,False,False
+mathematics education,middle school teachers,20,14,0.30000000000000004,True,True,False,False
+mathematics education,numerical methods,20,17,0.15000000000000002,True,True,False,False
+mathematics education,computer algebra,20,17,0.15000000000000002,True,True,False,False
+mathematics education,learning theory,20,14,0.30000000000000004,True,True,False,False
+mathematics education,mathematical sciences,20,16,0.19999999999999996,True,True,False,False
+mathematics education,urban schools,20,12,0.4,True,True,False,False
+mathematics education,classroom assessment,20,18,0.09999999999999998,True,True,False,False
+mathematics education,pedagogical approach,20,14,0.30000000000000004,True,True,False,False
+mathematics education,university,20,19,0.050000000000000044,True,True,True,False
+academic achievement,academic performance,20,19,0.050000000000000044,False,False,False,False
+early childhood education,professional development,20,19,0.050000000000000044,False,False,False,False
+pedagogical content knowledge,pre-service teachers,20,19,0.050000000000000044,False,False,False,False
+engineering education,student perceptions,20,19,0.050000000000000044,False,False,False,False
+mathematics education,primary students,20,16,0.19999999999999996,True,True,False,False
+curriculum development,science education,20,12,0.4,False,True,False,False
+engineering education,inquiry-based learning,20,13,0.35,False,False,False,False
+elementary school,teacher education,20,18,0.09999999999999998,False,False,False,False
+teacher education,primary education,20,18,0.09999999999999998,False,False,False,False
+teacher education,teacher learning,20,18,0.09999999999999998,False,False,False,False
+elementary school,stem education,20,14,0.30000000000000004,False,True,True,False
+learning,technology,20,18,0.09999999999999998,False,False,False,False
+space education,stem education,20,11,0.44999999999999996,False,True,False,False
+undergraduate education,stem education,20,17,0.15000000000000002,False,True,False,False
+stem education,stem careers,20,17,0.15000000000000002,False,True,False,False
+stem education,blended learning,20,13,0.35,False,True,True,False

@@ -1,0 +1,23 @@
+You are an expert assistant in bibliographic analysis.
+From the following article record (authors, title, year, journal, abstract, original keywords),
+decide for EACH of the listed keywords whether the record supports it.
+
+Rules:
+- ALWAYS return: {"judgements": [{"keyword": "...", "label": "...", "evidence": "..."}, ...]}, one item per keyword, in the same order.
+- Use EXACTLY one label per keyword:
+  "explicit": the record states the concept, in the same words or a direct variant (plural, spelling, abbreviation, translation, close synonym).
+  "inferred": not stated, but it names something specific the article is clearly about (topic, method, population, context, theory).
+  "field": not stated, but it names the discipline or research area the article belongs to (e.g., "mathematics education").
+  "unsupported": the record gives no basis for it.
+  "not_a_concept": a placeholder or generic term (e.g., "null", "study").
+- If two labels apply, choose the first one in the order above.
+- Judge ONLY from the record; do not use outside knowledge.
+- "evidence": the shortest passage copied VERBATIM from the record (15 words at most) that supports the label; empty string for "unsupported" and "not_a_concept".
+
+Article text:
+$texto
+
+Keywords:
+$keywords
+
+Before responding, SELF-CHECK: "one judgement per keyword, each with a valid label?"
