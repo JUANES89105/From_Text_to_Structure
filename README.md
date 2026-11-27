@@ -205,6 +205,14 @@ See `aditional_experiments/README.md`.
 
 ---
 
+# IEEE Access revision experiments
+
+`revision_experiments/` provides a compact, public reproducibility package for five revision analyses: a second blinded human evaluation, external validation in a UAV corpus, replication of the A5 grounding audit, expert assessment of three UAV conceptual routes, and the A9 systematic connectivity-pathway analysis. The package follows the numbering of the original workflow in notebooks 18–22.
+
+The public data contain stable internal publication identifiers, generated keywords, anonymized ratings, derived graph data, and representative shortest-path catalogs. Original bibliographic records, titles, abstracts, DOI, authors, source keywords, and vendor exports are not redistributed. See [`revision_experiments/README.md`](revision_experiments/README.md) for file descriptions, execution instructions, expected results, and the boundary between analyses reproducible from public data and those requiring authorized bibliographic inputs.
+
+---
+
 # Reproducibility
 
 ## Environment
