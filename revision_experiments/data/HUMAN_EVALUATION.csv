@@ -1,0 +1,401 @@
+public_article_id,public_keyword_id,keyword_position,keyword_text,EVALUATOR_01_rating,EVALUATOR_02_rating
+MATHEVAL-001,MATHEVAL-001-K01,1,co-teaching,A,A
+MATHEVAL-001,MATHEVAL-001-K02,2,argumentation,S,S
+MATHEVAL-001,MATHEVAL-001-K03,3,mathematics education,A,A
+MATHEVAL-001,MATHEVAL-001-K04,4,special education,A,A
+MATHEVAL-001,MATHEVAL-001-K05,5,teacher professional development,A,A
+MATHEVAL-003,MATHEVAL-003-K01,1,computational thinking,A,A
+MATHEVAL-003,MATHEVAL-003-K02,2,design-based learning,A,A
+MATHEVAL-003,MATHEVAL-003-K03,3,preservice teachers,A,A
+MATHEVAL-003,MATHEVAL-003-K04,4,mathematics education,A,A
+MATHEVAL-003,MATHEVAL-003-K05,5,teacher training,S,S
+MATHEVAL-004,MATHEVAL-004-K01,1,mathematics education,A,S
+MATHEVAL-004,MATHEVAL-004-K02,2,gamification,A,S
+MATHEVAL-004,MATHEVAL-004-K03,3,primary education,A,S
+MATHEVAL-004,MATHEVAL-004-K04,4,academic performance,A,S
+MATHEVAL-004,MATHEVAL-004-K05,5,student motivation,A,A
+MATHEVAL-006,MATHEVAL-006-K01,1,mathematics education,A,S
+MATHEVAL-006,MATHEVAL-006-K02,2,phenomenological philosophy,A,S
+MATHEVAL-006,MATHEVAL-006-K03,3,mathematical environment,S,S
+MATHEVAL-006,MATHEVAL-006-K04,4,philosophical study,S,S
+MATHEVAL-006,MATHEVAL-006-K05,5,calculus of variations,S,S
+MATHEVAL-010,MATHEVAL-010-K01,1,mathematics education,A,A
+MATHEVAL-010,MATHEVAL-010-K02,2,hybrid education,A,A
+MATHEVAL-010,MATHEVAL-010-K03,3,problem solving,A,A
+MATHEVAL-010,MATHEVAL-010-K04,4,university students,A,A
+MATHEVAL-010,MATHEVAL-010-K05,5,learning outcomes,A,A
+MATHEVAL-013,MATHEVAL-013-K01,1,mathematics education,A,A
+MATHEVAL-013,MATHEVAL-013-K02,2,logistic equation,A,A
+MATHEVAL-013,MATHEVAL-013-K03,3,qualitative analysis,A,A
+MATHEVAL-013,MATHEVAL-013-K04,4,mathematical modeling,S,S
+MATHEVAL-013,MATHEVAL-013-K05,5,educational contexts,A,A
+MATHEVAL-014,MATHEVAL-014-K01,1,mathematical thinking,S,S
+MATHEVAL-014,MATHEVAL-014-K02,2,educational apps,A,A
+MATHEVAL-014,MATHEVAL-014-K03,3,early childhood education,A,A
+MATHEVAL-014,MATHEVAL-014-K04,4,mathematical learning,A,A
+MATHEVAL-014,MATHEVAL-014-K05,5,cognitive fundamentals,S,S
+MATHEVAL-016,MATHEVAL-016-K01,1,mental objects,A,A
+MATHEVAL-016,MATHEVAL-016-K02,2,improper fraction,A,A
+MATHEVAL-016,MATHEVAL-016-K03,3,realistic mathematics education,A,A
+MATHEVAL-016,MATHEVAL-016-K04,4,design experiment,A,A
+MATHEVAL-016,MATHEVAL-016-K05,5,mathematization,A,A
+MATHEVAL-017,MATHEVAL-017-K01,1,mathematics education,A,A
+MATHEVAL-017,MATHEVAL-017-K02,2,responsibility,A,A
+MATHEVAL-017,MATHEVAL-017-K03,3,dialogism,A,A
+MATHEVAL-017,MATHEVAL-017-K04,4,biodiversity,A,A
+MATHEVAL-017,MATHEVAL-017-K05,5,ethics,A,A
+MATHEVAL-021,MATHEVAL-021-K01,1,racism,A,A
+MATHEVAL-021,MATHEVAL-021-K02,2,mathematics education,A,A
+MATHEVAL-021,MATHEVAL-021-K03,3,urban classroom,S,S
+MATHEVAL-021,MATHEVAL-021-K04,4,black students,A,A
+MATHEVAL-021,MATHEVAL-021-K05,5,racial identity,A,A
+MATHEVAL-022,MATHEVAL-022-K01,1,climate change,A,A
+MATHEVAL-022,MATHEVAL-022-K02,2,mathematics education,A,A
+MATHEVAL-022,MATHEVAL-022-K03,3,teacher education,S,S
+MATHEVAL-022,MATHEVAL-022-K04,4,critical thinking,S,S
+MATHEVAL-022,MATHEVAL-022-K05,5,statistics course,A,A
+MATHEVAL-024,MATHEVAL-024-K01,1,mathematics education,A,A
+MATHEVAL-024,MATHEVAL-024-K02,2,geopolitical south,A,A
+MATHEVAL-024,MATHEVAL-024-K03,3,knowledge making,S,S
+MATHEVAL-024,MATHEVAL-024-K04,4,language migrant,A,A
+MATHEVAL-024,MATHEVAL-024-K05,5,place-based thinking,A,A
+MATHEVAL-025,MATHEVAL-025-K01,1,mathematics education,A,A
+MATHEVAL-025,MATHEVAL-025-K02,2,technology integration,A,A
+MATHEVAL-025,MATHEVAL-025-K03,3,bibliometric study,A,A
+MATHEVAL-025,MATHEVAL-025-K04,4,teacher knowledge,S,S
+MATHEVAL-025,MATHEVAL-025-K05,5,educational technology,S,S
+MATHEVAL-026,MATHEVAL-026-K01,1,mathematics education,A,A
+MATHEVAL-026,MATHEVAL-026-K02,2,chatbots,A,A
+MATHEVAL-026,MATHEVAL-026-K03,3,student learning,A,A
+MATHEVAL-026,MATHEVAL-026-K04,4,evaluation design,A,A
+MATHEVAL-026,MATHEVAL-026-K05,5,artificial intelligence,A,A
+MATHEVAL-027,MATHEVAL-027-K01,1,mathematics education,A,A
+MATHEVAL-027,MATHEVAL-027-K02,2,vulnerability,A,A
+MATHEVAL-027,MATHEVAL-027-K03,3,literature review,A,A
+MATHEVAL-027,MATHEVAL-027-K04,4,population groups,A,A
+MATHEVAL-027,MATHEVAL-027-K05,5,inclusive education,A,A
+MATHEVAL-033,MATHEVAL-033-K01,1,mathematics education,A,A
+MATHEVAL-033,MATHEVAL-033-K02,2,teacher professional development,A,A
+MATHEVAL-033,MATHEVAL-033-K03,3,student learning,A,A
+MATHEVAL-033,MATHEVAL-033-K04,4,literature review,S,A
+MATHEVAL-033,MATHEVAL-033-K05,5,research instruments,S,S
+MATHEVAL-036,MATHEVAL-036-K01,1,mathematics education,A,A
+MATHEVAL-036,MATHEVAL-036-K02,2,statistical accessibility,A,A
+MATHEVAL-036,MATHEVAL-036-K03,3,educational sciences,S,A
+MATHEVAL-036,MATHEVAL-036-K04,4,data analysis,A,A
+MATHEVAL-036,MATHEVAL-036-K05,5,statistical methods,S,S
+MATHEVAL-037,MATHEVAL-037-K01,1,artificial intelligence,A,A
+MATHEVAL-037,MATHEVAL-037-K02,2,mathematics education,A,A
+MATHEVAL-037,MATHEVAL-037-K03,3,systematic review,A,A
+MATHEVAL-037,MATHEVAL-037-K04,4,research applications,S,S
+MATHEVAL-037,MATHEVAL-037-K05,5,teaching learning processes,S,S
+MATHEVAL-039,MATHEVAL-039-K01,1,mathematics education,A,A
+MATHEVAL-039,MATHEVAL-039-K02,2,dialogic perspective,A,A
+MATHEVAL-039,MATHEVAL-039-K03,3,youth education,S,S
+MATHEVAL-039,MATHEVAL-039-K04,4,pedagogical concept,A,A
+MATHEVAL-039,MATHEVAL-039-K05,5,freirean dialogicity,S,S
+MATHEVAL-042,MATHEVAL-042-K01,1,sustainable development,A,A
+MATHEVAL-042,MATHEVAL-042-K02,2,statistics education,A,A
+MATHEVAL-042,MATHEVAL-042-K03,3,probability education,A,A
+MATHEVAL-042,MATHEVAL-042-K04,4,primary education,S,A
+MATHEVAL-042,MATHEVAL-042-K05,5,cognitive demand,A,A
+MATHEVAL-043,MATHEVAL-043-K01,1,mathematics education,A,A
+MATHEVAL-043,MATHEVAL-043-K02,2,historical evolution,S,A
+MATHEVAL-043,MATHEVAL-043-K03,3,research discipline,A,A
+MATHEVAL-043,MATHEVAL-043-K04,4,italian university,A,A
+MATHEVAL-043,MATHEVAL-043-K05,5,academic levels,A,A
+MATHEVAL-047,MATHEVAL-047-K01,1,mathematical modelling,A,A
+MATHEVAL-047,MATHEVAL-047-K02,2,teacher education,A,A
+MATHEVAL-047,MATHEVAL-047-K03,3,primary school,A,A
+MATHEVAL-047,MATHEVAL-047-K04,4,anthropological theory,S,S
+MATHEVAL-047,MATHEVAL-047-K05,5,didactics,S,A
+MATHEVAL-048,MATHEVAL-048-K01,1,mathematics education,A,A
+MATHEVAL-048,MATHEVAL-048-K02,2,postgraduate studies,A,A
+MATHEVAL-048,MATHEVAL-048-K03,3,venezuela,A,A
+MATHEVAL-048,MATHEVAL-048-K04,4,latin america,S,S
+MATHEVAL-048,MATHEVAL-048-K05,5,thesis,A,A
+MATHEVAL-049,MATHEVAL-049-K01,1,mathematics education,S,A
+MATHEVAL-049,MATHEVAL-049-K02,2,primary education,A,A
+MATHEVAL-049,MATHEVAL-049-K03,3,teachers conceptions,A,A
+MATHEVAL-049,MATHEVAL-049-K04,4,teaching context,S,A
+MATHEVAL-049,MATHEVAL-049-K05,5,mathematical skills,S,S
+MATHEVAL-050,MATHEVAL-050-K01,1,mathematics education,S,S
+MATHEVAL-050,MATHEVAL-050-K02,2,critical thinking,A,A
+MATHEVAL-050,MATHEVAL-050-K03,3,computational thinking,A,A
+MATHEVAL-050,MATHEVAL-050-K04,4,secondary education,A,A
+MATHEVAL-050,MATHEVAL-050-K05,5,learning outcomes,S,S
+MATHEVAL-052,MATHEVAL-052-K01,1,mathematics education,A,A
+MATHEVAL-052,MATHEVAL-052-K02,2,value judgement,A,A
+MATHEVAL-052,MATHEVAL-052-K03,3,praxeology,A,A
+MATHEVAL-052,MATHEVAL-052-K04,4,didactic paradigm,A,A
+MATHEVAL-052,MATHEVAL-052-K05,5,anthropological theory,A,A
+MATHEVAL-054,MATHEVAL-054-K01,1,mathematics education,A,A
+MATHEVAL-054,MATHEVAL-054-K02,2,virtual reality,A,A
+MATHEVAL-054,MATHEVAL-054-K03,3,children learning,A,A
+MATHEVAL-054,MATHEVAL-054-K04,4,basic mathematics,A,A
+MATHEVAL-054,MATHEVAL-054-K05,5,multidisciplinary group,A,A
+MATHEVAL-056,MATHEVAL-056-K01,1,mathematical identity,S,S
+MATHEVAL-056,MATHEVAL-056-K02,2,higher education,A,A
+MATHEVAL-056,MATHEVAL-056-K03,3,virtual contexts,A,A
+MATHEVAL-056,MATHEVAL-056-K04,4,mathematics course,A,A
+MATHEVAL-056,MATHEVAL-056-K05,5,covid-19 pandemic,A,A
+MATHEVAL-057,MATHEVAL-057-K01,1,mathematics instructional practices,A,A
+MATHEVAL-057,MATHEVAL-057-K02,2,primary education,A,A
+MATHEVAL-057,MATHEVAL-057-K03,3,teacher role adoption,A,A
+MATHEVAL-057,MATHEVAL-057-K04,4,school experience,A,A
+MATHEVAL-057,MATHEVAL-057-K05,5,beliefs about mathematics,A,A
+MATHEVAL-059,MATHEVAL-059-K01,1,mathematics education,A,A
+MATHEVAL-059,MATHEVAL-059-K02,2,value judgements,A,A
+MATHEVAL-059,MATHEVAL-059-K03,3,didactics,A,A
+MATHEVAL-059,MATHEVAL-059-K04,4,anthropological theory,A,A
+MATHEVAL-059,MATHEVAL-059-K05,5,ontosemiotic approach,A,A
+MATHEVAL-062,MATHEVAL-062-K01,1,mathematics education,A,A
+MATHEVAL-062,MATHEVAL-062-K02,2,knowledge production,S,S
+MATHEVAL-062,MATHEVAL-062-K03,3,aesthetic issues,A,A
+MATHEVAL-062,MATHEVAL-062-K04,4,violence in education,A,A
+MATHEVAL-062,MATHEVAL-062-K05,5,epistemological anarchism,A,A
+MATHEVAL-064,MATHEVAL-064-K01,1,mathematics education,A,A
+MATHEVAL-064,MATHEVAL-064-K02,2,heteronormativity,S,S
+MATHEVAL-064,MATHEVAL-064-K03,3,social justice,A,A
+MATHEVAL-064,MATHEVAL-064-K04,4,lgbtqiap+,S,S
+MATHEVAL-064,MATHEVAL-064-K05,5,mathematical knowledge,A,A
+MATHEVAL-066,MATHEVAL-066-K01,1,human rights,A,A
+MATHEVAL-066,MATHEVAL-066-K02,2,critical mathematics education,A,A
+MATHEVAL-066,MATHEVAL-066-K03,3,pedagogical action,A,A
+MATHEVAL-066,MATHEVAL-066-K04,4,political decisions,A,A
+MATHEVAL-066,MATHEVAL-066-K05,5,social transformation,A,A
+MATHEVAL-067,MATHEVAL-067-K01,1,critical mathematics education,A,A
+MATHEVAL-067,MATHEVAL-067-K02,2,teacher empowerment,A,A
+MATHEVAL-067,MATHEVAL-067-K03,3,liberating education,A,A
+MATHEVAL-067,MATHEVAL-067-K04,4,dialogical analysis,A,A
+MATHEVAL-067,MATHEVAL-067-K05,5,bureaucratization,A,A
+MATHEVAL-072,MATHEVAL-072-K01,1,amazon forest,A,A
+MATHEVAL-072,MATHEVAL-072-K02,2,mathematics education,A,A
+MATHEVAL-072,MATHEVAL-072-K03,3,yanomami people,A,A
+MATHEVAL-072,MATHEVAL-072-K04,4,decolonial ways,A,A
+MATHEVAL-072,MATHEVAL-072-K05,5,social justice,A,A
+MATHEVAL-076,MATHEVAL-076-K01,1,mathematics education,S,S
+MATHEVAL-076,MATHEVAL-076-K02,2,socio-political approach,A,A
+MATHEVAL-076,MATHEVAL-076-K03,3,colombia,A,A
+MATHEVAL-076,MATHEVAL-076-K04,4,critical mathematics education,A,A
+MATHEVAL-076,MATHEVAL-076-K05,5,social justice,S,S
+MATHEVAL-078,MATHEVAL-078-K01,1,mathematical programming,A,A
+MATHEVAL-078,MATHEVAL-078-K02,2,education,S,S
+MATHEVAL-078,MATHEVAL-078-K03,3,gender equality,A,A
+MATHEVAL-078,MATHEVAL-078-K04,4,primary education,A,A
+MATHEVAL-078,MATHEVAL-078-K05,5,educational technology,A,A
+MATHEVAL-079,MATHEVAL-079-K01,1,mathematics education,A,A
+MATHEVAL-079,MATHEVAL-079-K02,2,secondary education,A,A
+MATHEVAL-079,MATHEVAL-079-K03,3,lego,S,S
+MATHEVAL-079,MATHEVAL-079-K04,4,robotics,S,S
+MATHEVAL-079,MATHEVAL-079-K05,5,constructivist teaching,A,A
+MATHEVAL-080,MATHEVAL-080-K01,1,mathematics education,A,A
+MATHEVAL-080,MATHEVAL-080-K02,2,primary education,A,A
+MATHEVAL-080,MATHEVAL-080-K03,3,virtual simulation,A,A
+MATHEVAL-080,MATHEVAL-080-K04,4,mathematical competence,A,A
+MATHEVAL-080,MATHEVAL-080-K05,5,quantity problems,S,S
+MATHEVAL-081,MATHEVAL-081-K01,1,mathematics education,S,A
+MATHEVAL-081,MATHEVAL-081-K02,2,disability,S,A
+MATHEVAL-081,MATHEVAL-081-K03,3,inclusive education,A,A
+MATHEVAL-081,MATHEVAL-081-K04,4,teaching methods,A,A
+MATHEVAL-081,MATHEVAL-081-K05,5,special education,A,A
+MATHEVAL-083,MATHEVAL-083-K01,1,mathematical competence,S,A
+MATHEVAL-083,MATHEVAL-083-K02,2,primary school,A,A
+MATHEVAL-083,MATHEVAL-083-K03,3,physical education,A,A
+MATHEVAL-083,MATHEVAL-083-K04,4,mathematics education,S,S
+MATHEVAL-083,MATHEVAL-083-K05,5,case study,A,A
+MATHEVAL-085,MATHEVAL-085-K01,1,mathematics education,A,A
+MATHEVAL-085,MATHEVAL-085-K02,2,olympiad,A,A
+MATHEVAL-085,MATHEVAL-085-K03,3,competition,S,S
+MATHEVAL-085,MATHEVAL-085-K04,4,community,S,S
+MATHEVAL-085,MATHEVAL-085-K05,5,education,S,S
+MATHEVAL-087,MATHEVAL-087-K01,1,mathematics education,S,A
+MATHEVAL-087,MATHEVAL-087-K02,2,social studies,A,A
+MATHEVAL-087,MATHEVAL-087-K03,3,marxist theory,A,A
+MATHEVAL-087,MATHEVAL-087-K04,4,poststructuralists,A,A
+MATHEVAL-087,MATHEVAL-087-K05,5,power dynamics,A,A
+MATHEVAL-088,MATHEVAL-088-K01,1,critical mathematics education,A,A
+MATHEVAL-088,MATHEVAL-088-K02,2,ethnomathematics,A,A
+MATHEVAL-088,MATHEVAL-088-K03,3,social justice,A,A
+MATHEVAL-088,MATHEVAL-088-K04,4,mathematics education,A,A
+MATHEVAL-088,MATHEVAL-088-K05,5,socio-political structuring,S,S
+MATHEVAL-089,MATHEVAL-089-K01,1,mathematics education,A,A
+MATHEVAL-089,MATHEVAL-089-K02,2,educational policies,A,A
+MATHEVAL-089,MATHEVAL-089-K03,3,diversity,A,A
+MATHEVAL-089,MATHEVAL-089-K04,4,normal student,S,S
+MATHEVAL-089,MATHEVAL-089-K05,5,hegemony,S,S
+MATHEVAL-090,MATHEVAL-090-K01,1,mathematics education,A,A
+MATHEVAL-090,MATHEVAL-090-K02,2,rural secondary education,S,A
+MATHEVAL-090,MATHEVAL-090-K03,3,flexible teaching,A,A
+MATHEVAL-090,MATHEVAL-090-K04,4,covid-19 pandemic,A,A
+MATHEVAL-090,MATHEVAL-090-K05,5,learning achievement,A,A
+MATHEVAL-093,MATHEVAL-093-K01,1,digital skills,A,A
+MATHEVAL-093,MATHEVAL-093-K02,2,mathematics education,A,A
+MATHEVAL-093,MATHEVAL-093-K03,3,higher education,A,A
+MATHEVAL-093,MATHEVAL-093-K04,4,teaching competence,A,A
+MATHEVAL-093,MATHEVAL-093-K05,5,problem solving,A,A
+MATHEVAL-095,MATHEVAL-095-K01,1,mathematics education,A,A
+MATHEVAL-095,MATHEVAL-095-K02,2,school environment,A,A
+MATHEVAL-095,MATHEVAL-095-K03,3,evaluation program,A,A
+MATHEVAL-095,MATHEVAL-095-K04,4,teaching practices,A,A
+MATHEVAL-095,MATHEVAL-095-K05,5,teacher autonomy,A,A
+MATHEVAL-096,MATHEVAL-096-K01,1,math anxiety,A,A
+MATHEVAL-096,MATHEVAL-096-K02,2,primary education,A,A
+MATHEVAL-096,MATHEVAL-096-K03,3,covid-19,A,A
+MATHEVAL-096,MATHEVAL-096-K04,4,gender,A,A
+MATHEVAL-096,MATHEVAL-096-K05,5,age,S,A
+MATHEVAL-097,MATHEVAL-097-K01,1,mathematics education,A,A
+MATHEVAL-097,MATHEVAL-097-K02,2,decolonial,A,A
+MATHEVAL-097,MATHEVAL-097-K03,3,transcomplex,A,A
+MATHEVAL-097,MATHEVAL-097-K04,4,sentipensante,A,A
+MATHEVAL-097,MATHEVAL-097-K05,5,transphilosophy,A,A
+MATHEVAL-099,MATHEVAL-099-K01,1,mathematics education,A,A
+MATHEVAL-099,MATHEVAL-099-K02,2,didactic suitability,S,S
+MATHEVAL-099,MATHEVAL-099-K03,3,virtual education,S,A
+MATHEVAL-099,MATHEVAL-099-K04,4,ontosemiotic approach,A,A
+MATHEVAL-099,MATHEVAL-099-K05,5,collegial collaboration,S,S
+MATHEVAL-101,MATHEVAL-101-K01,1,numerical ability,A,A
+MATHEVAL-101,MATHEVAL-101-K02,2,cognitive psychology,A,A
+MATHEVAL-101,MATHEVAL-101-K03,3,mathematics education,A,A
+MATHEVAL-101,MATHEVAL-101-K04,4,early development,S,S
+MATHEVAL-101,MATHEVAL-101-K05,5,numerical cognition,S,S
+MATHEVAL-103,MATHEVAL-103-K01,1,statistical education,A,A
+MATHEVAL-103,MATHEVAL-103-K02,2,critical mathematics education,A,A
+MATHEVAL-103,MATHEVAL-103-K03,3,literacy,A,A
+MATHEVAL-103,MATHEVAL-103-K04,4,reasoning,A,A
+MATHEVAL-103,MATHEVAL-103-K05,5,participatory citizens,A,A
+MATHEVAL-104,MATHEVAL-104-K01,1,mathematics education,S,A
+MATHEVAL-104,MATHEVAL-104-K02,2,gender bias,A,A
+MATHEVAL-104,MATHEVAL-104-K03,3,costa rican education,S,A
+MATHEVAL-104,MATHEVAL-104-K04,4,secondary education,A,A
+MATHEVAL-104,MATHEVAL-104-K05,5,perception of mathematics,A,A
+MATHEVAL-109,MATHEVAL-109-K01,1,inclusive mathematics education,A,A
+MATHEVAL-109,MATHEVAL-109-K02,2,master's program,A,A
+MATHEVAL-109,MATHEVAL-109-K03,3,boyaca colombia,S,S
+MATHEVAL-109,MATHEVAL-109-K04,4,mathematics teachers,A,A
+MATHEVAL-109,MATHEVAL-109-K05,5,inclusive education,A,A
+MATHEVAL-110,MATHEVAL-110-K01,1,mathematics education,A,A
+MATHEVAL-110,MATHEVAL-110-K02,2,decolonial,S,S
+MATHEVAL-110,MATHEVAL-110-K03,3,freirian,S,S
+MATHEVAL-110,MATHEVAL-110-K04,4,liberation,S,A
+MATHEVAL-110,MATHEVAL-110-K05,5,transcomplex,S,S
+MATHEVAL-113,MATHEVAL-113-K01,1,mathematical modeling,A,A
+MATHEVAL-113,MATHEVAL-113-K02,2,elementary education,S,S
+MATHEVAL-113,MATHEVAL-113-K03,3,interdisciplinary learning,A,A
+MATHEVAL-113,MATHEVAL-113-K04,4,hydraulic arm,A,A
+MATHEVAL-113,MATHEVAL-113-K05,5,linear variation,A,A
+MATHEVAL-116,MATHEVAL-116-K01,1,mathematics education,A,A
+MATHEVAL-116,MATHEVAL-116-K02,2,spanish-speaking countries,A,A
+MATHEVAL-116,MATHEVAL-116-K03,3,open access documentation,A,A
+MATHEVAL-116,MATHEVAL-116-K04,4,educational levels,A,A
+MATHEVAL-116,MATHEVAL-116-K05,5,pedagogical notions,A,A
+MATHEVAL-117,MATHEVAL-117-K01,1,mathematics education,A,A
+MATHEVAL-117,MATHEVAL-117-K02,2,decroly method,A,A
+MATHEVAL-117,MATHEVAL-117-K03,3,educational games,A,A
+MATHEVAL-117,MATHEVAL-117-K04,4,school supplies,A,A
+MATHEVAL-117,MATHEVAL-117-K05,5,mathematical content,A,A
+MATHEVAL-118,MATHEVAL-118-K01,1,mathematics education,A,A
+MATHEVAL-118,MATHEVAL-118-K02,2,colombian community,A,A
+MATHEVAL-118,MATHEVAL-118-K03,3,research innovation,A,A
+MATHEVAL-118,MATHEVAL-118-K04,4,mathematics topics,A,A
+MATHEVAL-118,MATHEVAL-118-K05,5,educational level,A,A
+MATHEVAL-120,MATHEVAL-120-K01,1,education for sustainable development,A,A
+MATHEVAL-120,MATHEVAL-120-K02,2,math classes,A,A
+MATHEVAL-120,MATHEVAL-120-K03,3,future teachers,A,A
+MATHEVAL-120,MATHEVAL-120-K04,4,teacher training,A,A
+MATHEVAL-120,MATHEVAL-120-K05,5,mathematical education,A,A
+MATHEVAL-121,MATHEVAL-121-K01,1,game-based learning,A,A
+MATHEVAL-121,MATHEVAL-121-K02,2,mathematics education,A,A
+MATHEVAL-121,MATHEVAL-121-K03,3,higher education,A,A
+MATHEVAL-121,MATHEVAL-121-K04,4,systematic review,A,A
+MATHEVAL-121,MATHEVAL-121-K05,5,bibliometric analysis,A,A
+MATHEVAL-124,MATHEVAL-124-K01,1,mathematics education,A,A
+MATHEVAL-124,MATHEVAL-124-K02,2,pedagogical resource,A,A
+MATHEVAL-124,MATHEVAL-124-K03,3,basic education,S,A
+MATHEVAL-124,MATHEVAL-124-K04,4,quasi-experimental design,A,A
+MATHEVAL-124,MATHEVAL-124-K05,5,statistical significance,A,A
+MATHEVAL-127,MATHEVAL-127-K01,1,mathematics education,A,A
+MATHEVAL-127,MATHEVAL-127-K02,2,co-authorship network,A,A
+MATHEVAL-127,MATHEVAL-127-K03,3,delphi method,A,A
+MATHEVAL-127,MATHEVAL-127-K04,4,bibliometric methods,A,A
+MATHEVAL-127,MATHEVAL-127-K05,5,scientific productivity,A,A
+MATHEVAL-128,MATHEVAL-128-K01,1,math anxiety,A,A
+MATHEVAL-128,MATHEVAL-128-K02,2,working memory,A,A
+MATHEVAL-128,MATHEVAL-128-K03,3,arithmetic skills,A,A
+MATHEVAL-128,MATHEVAL-128-K04,4,elementary education,A,A
+MATHEVAL-128,MATHEVAL-128-K05,5,preservice teachers,A,A
+MATHEVAL-130,MATHEVAL-130-K01,1,mathematics education,A,A
+MATHEVAL-130,MATHEVAL-130-K02,2,digital humanities,A,A
+MATHEVAL-130,MATHEVAL-130-K03,3,textual analysis,A,A
+MATHEVAL-130,MATHEVAL-130-K04,4,knowledge production,A,A
+MATHEVAL-130,MATHEVAL-130-K05,5,research agendas,A,A
+MATHEVAL-131,MATHEVAL-131-K01,1,decolonial education,A,A
+MATHEVAL-131,MATHEVAL-131-K02,2,mathematical education,A,A
+MATHEVAL-131,MATHEVAL-131-K03,3,anthropolitics,A,A
+MATHEVAL-131,MATHEVAL-131-K04,4,transcomplexity,A,A
+MATHEVAL-131,MATHEVAL-131-K05,5,cognitive-affective systematizations,S,S
+MATHEVAL-143,MATHEVAL-143-K01,1,artificial intelligence,A,A
+MATHEVAL-143,MATHEVAL-143-K02,2,teacher training,A,A
+MATHEVAL-143,MATHEVAL-143-K03,3,educational environment,A,A
+MATHEVAL-143,MATHEVAL-143-K04,4,adaptive training,A,A
+MATHEVAL-143,MATHEVAL-143-K05,5,pedagogical experiment,A,A
+MATHEVAL-147,MATHEVAL-147-K01,1,statistical graphs,A,A
+MATHEVAL-147,MATHEVAL-147-K02,2,mathematical textbooks,S,S
+MATHEVAL-147,MATHEVAL-147-K03,3,primary education,A,A
+MATHEVAL-147,MATHEVAL-147-K04,4,curricular guidelines,A,A
+MATHEVAL-147,MATHEVAL-147-K05,5,bar graphs,S,S
+MATHEVAL-150,MATHEVAL-150-K01,1,didactic-mathematical knowledge,A,A
+MATHEVAL-150,MATHEVAL-150-K02,2,elementary mathematics,A,A
+MATHEVAL-150,MATHEVAL-150-K03,3,future teachers,S,S
+MATHEVAL-150,MATHEVAL-150-K04,4,basic education,S,S
+MATHEVAL-150,MATHEVAL-150-K05,5,instrument validation,A,A
+MATHEVAL-151,MATHEVAL-151-K01,1,bachelor-masters system,A,A
+MATHEVAL-151,MATHEVAL-151-K02,2,pedagogical education,A,A
+MATHEVAL-151,MATHEVAL-151-K03,3,research readiness,S,S
+MATHEVAL-151,MATHEVAL-151-K04,4,higher education,A,A
+MATHEVAL-151,MATHEVAL-151-K05,5,professional qualities,S,A
+MATHEVAL-153,MATHEVAL-153-K01,1,distributed leadership,A,A
+MATHEVAL-153,MATHEVAL-153-K02,2,mathematics education,A,A
+MATHEVAL-153,MATHEVAL-153-K03,3,socioeconomic groups,S,A
+MATHEVAL-153,MATHEVAL-153-K04,4,linear hierarchical models,A,A
+MATHEVAL-153,MATHEVAL-153-K05,5,quality education,S,S
+MATHEVAL-160,MATHEVAL-160-K01,1,social cognitive career theory,A,A
+MATHEVAL-160,MATHEVAL-160-K02,2,colombian secondary education,A,A
+MATHEVAL-160,MATHEVAL-160-K03,3,mathematics and science,A,A
+MATHEVAL-160,MATHEVAL-160-K04,4,structural equation modeling,A,A
+MATHEVAL-160,MATHEVAL-160-K05,5,self-efficacy,A,A
+MATHEVAL-162,MATHEVAL-162-K01,1,mathematics teaching,A,A
+MATHEVAL-162,MATHEVAL-162-K02,2,primary classrooms,A,A
+MATHEVAL-162,MATHEVAL-162-K03,3,student learning,A,A
+MATHEVAL-162,MATHEVAL-162-K04,4,latin america,A,A
+MATHEVAL-162,MATHEVAL-162-K05,5,educational resources,A,A
+MATHEVAL-163,MATHEVAL-163-K01,1,playful education,S,S
+MATHEVAL-163,MATHEVAL-163-K02,2,mathematics education,A,A
+MATHEVAL-163,MATHEVAL-163-K03,3,kindergarten,A,A
+MATHEVAL-163,MATHEVAL-163-K04,4,science education,A,A
+MATHEVAL-163,MATHEVAL-163-K05,5,action research,A,A
+MATHEVAL-164,MATHEVAL-164-K01,1,mathematics education,A,A
+MATHEVAL-164,MATHEVAL-164-K02,2,empowerment,A,A
+MATHEVAL-164,MATHEVAL-164-K03,3,characterization,S,S
+MATHEVAL-164,MATHEVAL-164-K04,4,mathematical models,A,A
+MATHEVAL-164,MATHEVAL-164-K05,5,democratic participation,A,A
+MATHEVAL-173,MATHEVAL-173-K01,1,scientific utopia,A,A
+MATHEVAL-173,MATHEVAL-173-K02,2,rhetorical phenomenon,S,S
+MATHEVAL-173,MATHEVAL-173-K03,3,scientific worldview,A,A
+MATHEVAL-173,MATHEVAL-173-K04,4,paratexts,A,A
+MATHEVAL-173,MATHEVAL-173-K05,5,scientific rhetoric,A,A
+MATHEVAL-174,MATHEVAL-174-K01,1,physics,S,S
+MATHEVAL-174,MATHEVAL-174-K02,2,mathematics,S,S
+MATHEVAL-174,MATHEVAL-174-K03,3,education,A,A
+MATHEVAL-174,MATHEVAL-174-K04,4,technology,A,A
+MATHEVAL-174,MATHEVAL-174-K05,5,collaboration,A,A
+MATHEVAL-175,MATHEVAL-175-K01,1,mathematics education,A,A
+MATHEVAL-175,MATHEVAL-175-K02,2,academic networks,A,A
+MATHEVAL-175,MATHEVAL-175-K03,3,phd theses,A,A
+MATHEVAL-175,MATHEVAL-175-K04,4,collaboration networks,A,A
+MATHEVAL-175,MATHEVAL-175-K05,5,gender bias,A,A
+MATHEVAL-180,MATHEVAL-180-K01,1,mathematics education,A,A
+MATHEVAL-180,MATHEVAL-180-K02,2,teaching learning processes,A,A
+MATHEVAL-180,MATHEVAL-180-K03,3,mathematical knowledge,S,S
+MATHEVAL-180,MATHEVAL-180-K04,4,instruction processes,S,S
+MATHEVAL-180,MATHEVAL-180-K05,5,educational suitability,A,A
