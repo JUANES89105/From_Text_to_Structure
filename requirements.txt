@@ -1,4 +1,4 @@
-# Single environment for every notebook in this repository (1 to 15 and aditional_experiments/).
+# Single environment for every notebook in this repository (1 to 22 and aditional_experiments/).
 # Versions are the ones recorded in results/*/metadata.json and results/e1_baselines/package_versions.json.
 # Install (CPU-only torch):
 #   python3 -m venv .venv
