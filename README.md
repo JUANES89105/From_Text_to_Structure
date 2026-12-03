@@ -96,7 +96,6 @@ The original Scopus metadata are subject to Elsevier's licensing terms and there
 ├── 15. EXTRACTION_COST.ipynb              Token usage and inference cost reconstruction     (Appendix A-D)
 ├── 16. UNGROUNDED_GRAPH_IMPACT.ipynb      CRS rebuilt without the ungrounded keywords       (Section IV-C3, Table 8)
 ├── 17. UNGROUNDED_LLM_REVIEW.ipynb        LLM-as-a-judge review of ungrounded keywords      (Section IV-C3, Table 9)
-├── revision_experiments/                  Notebooks 18 to 22 with their data, path catalogs and figures (own README)
 ├── data/                                  Public inputs added in the revision (see table above)
 ├── results/                               Outputs of notebooks 8 to 17, one folder per experiment
 ├── scripts/                               Library modules imported by the notebooks
@@ -206,22 +205,6 @@ See `aditional_experiments/README.md`.
 
 ---
 
-# Notebooks 18 to 22
-
-`revision_experiments/` holds the analyses added in the third revision, with their inputs:
-
-| Notebook | Content | Manuscript |
-|---|---|---|
-| `18. HUMAN_EVAL_M2.ipynb` | Second rating of 80 articles and inter-rater agreement | Section IV-A1, Table 3 |
-| `19. UAV_EXTERNAL_VALIDATION.ipynb` | Networks of the UAV corpus, coverage by an independent systematic review, permutation test | Section IV-E, Figure 10 |
-| `20. UAV_GROUNDING_AUDIT.ipynb` | Grounding audit of the UAV keywords | Section IV-A5 |
-| `21. UAV_EXPERT_ROUTES.ipynb` | Three pathways assessed by a specialist | Section IV-E, Table 14 |
-| `22. CONNECTIVITY_PATHWAYS.ipynb` | Catalogs of representative shortest paths in both networks | Section IV-D5, Table 13, Figures 8 and 9 |
-
-The folder distributes internal publication identifiers, generated keywords, ratings, networks and path catalogs. Titles, abstracts, DOI, authors and source keywords of the records are not redistributed. See [`revision_experiments/README.md`](revision_experiments/README.md).
-
----
-
 # Reproducibility
 
 ## Environment
@@ -241,7 +224,7 @@ The embedding model is `sentence-transformers/paraphrase-multilingual-MiniLM-L12
 
 ## Order
 
-Notebooks 1 to 5 form the pipeline and must run in order (notebook 1 requires an OpenRouter key and the private records; its output `EID_KEYWORDS.xlsx` is provided). Notebooks 6 to 15 are independent of each other and start from the public files (and, where stated, the private records); each one begins by reproducing a published result before computing new numbers, and ends with a cell that compares its results with the values printed in the manuscript. Notebooks 16 to 22 start from the public files and make no model call other than the embedding of keywords; notebook 17 reads the stored labels of the judge.
+Notebooks 1 to 5 form the pipeline and must run in order (notebook 1 requires an OpenRouter key and the private records; its output `EID_KEYWORDS.xlsx` is provided). Notebooks 6 to 15 are independent of each other and start from the public files (and, where stated, the private records); each one begins by reproducing a published result before computing new numbers, and ends with a cell that compares its results with the values printed in the manuscript.
 
 ---
 
